@@ -1,0 +1,16 @@
+
+.venv/
+venv/
+__pycache__/
+.ascii_cache/
+.vscode/
+.DS_Store
+.env
+*.pyc
+*.mp4
+*.mov
+*.mp3
+*.onnx
+*.npz
+*.zip
+*_backup.py
